@@ -136,3 +136,7 @@ adoption; no automated merge, release, deployment, or publishing is enabled.
 - If a script fails, read the full error message before changing code.
 
 Happy scripting!
+
+## Licence
+
+[MIT](LICENSE). Use it, change it and share it.
